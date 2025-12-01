@@ -1,0 +1,422 @@
+
+{
+  "common": {
+    "addPhoto": "Add Photo",
+    "useCamera": "Use Camera",
+    "uploadFile": "Upload File",
+    "capture": "Capture",
+    "kgUnit": "L",
+    "optional": "(optional)",
+    "submitted": "Submitted!",
+    "submitting": "Submitting...",
+    "gettingLocation": "Getting location...",
+    "photoUploadsDisabled": "File uploads from device are currently disabled by the administrator.",
+    "error": {
+      "submissionFailed": "Failed to save submission. Please try again.",
+      "cameraAccess": "Could not access camera. Please check permissions.",
+      "microphoneAccess": "Could not access microphone. Please check permissions."
+    },
+    "shift": {
+      "morning": "Morning",
+      "evening": "Evening"
+    },
+    "status": {
+      "active": "Active",
+      "inactive": "Inactive"
+    }
+  },
+  "login": {
+    "title": "Driver Login",
+    "mobileLabel": "Mobile Number",
+    "button": "Login",
+    "error": "Invalid mobile number. Please try again."
+  },
+  "dashboard": {
+    "title": "Dashboard",
+    "welcome": "Welcome, {{name}}!",
+    "summaryText": "Summary for the {{shift}} shift.",
+    "morningShift": "Morning Shift",
+    "eveningShift": "Evening Shift",
+    "progressTitle": "Shift Progress",
+    "totalMilk": "Total Milk (L)",
+    "feedDelivered": "Feed Delivered",
+    "startTaskTitle": "Start a Task",
+    "remainingFarmersTitle": "Remaining Farmers",
+    "visitedFarmersTitle": "Visited Farmers",
+    "allVisited": "🎉 All farmers visited for the {{shift}} shift!",
+    "sync": "Sync",
+    "syncing": "Syncing...",
+    "offlineMessage": "You are offline. Submissions will be synced later.",
+    "online": "Online",
+    "offline": "Offline",
+    "logout": "Logout",
+    "selectLanguage": "Select Language",
+    "visited": "Visited",
+    "remaining": "Remaining",
+    "noFarmers": "No farmers in this list.",
+    "viewAll": "View All",
+    "pendingSync": "Pending Sync"
+  },
+  "nav": {
+    "home": "Home",
+    "milk": "Milk",
+    "quality": "Quality",
+    "feed": "Feed",
+    "log": "Log",
+    "admin": "Admin"
+  },
+  "viewTitle": {
+    "milk": "Milk Collection",
+    "quality": "Quality Check",
+    "feed": "Feed Sale",
+    "log": "Today's Log"
+  },
+  "homeCard": {
+    "milkCollection": "Milk Collection",
+    "qualityCheck": "Quality Check",
+    "feedSale": "Feed Sale"
+  },
+  "farmerList": {
+    "selectFarmer": "Select a farmer to continue.",
+    "noFarmers": "No active farmers found for this task.",
+    "youAreHere": "You are here",
+    "listView": "List View",
+    "mapView": "Map View",
+    "select": "Select",
+    "findByCode": "Find by Code",
+    "searchPlaceholder": "Search by name or code...",
+    "toggle": {
+        "active": "Active",
+        "assigned": "Assigned",
+        "submitted": "Submitted"
+    }
+  },
+  "farmerDetails": {
+    "formsTab": "Forms",
+    "ledgerTab": "Ledger",
+    "submissionHistory": "Transaction History",
+    "noSubmissions": "No transactions recorded yet.",
+    "historyItem": {
+      "milkCollection": "Milk Collection",
+      "weight": "Weight",
+      "feedSale": "Feed Sale",
+      "quantity": "Qty",
+      "qualityCheck": "Quality Check",
+      "photoRecord": "Photo record submitted."
+    }
+  },
+  "milkCollectionForm": {
+    "title": "1. Record Milk Collection",
+    "weighInPhotos": "Weigh-in Photos",
+    "readWeightTooltip": "Read weight from this image",
+    "weightLabel": "Volume (L)",
+    "weightPlaceholder": "e.g., 15.5",
+    "readWeightError": "Could not read weight from image. Please enter it manually.",
+    "successMessage": "Milk collection recorded!",
+    "submitButton": "Submit Milk Collection",
+    "closePreview": "Close preview"
+  },
+  "feedSaleForm": {
+    "title": "2. Record Feed Sale",
+    "selectProduct": "Select Feed Product",
+    "loadingProductsError": "Could not load feed products.",
+    "quantityLabel": "Quantity",
+    "totalCost": "Total Cost",
+    "confirmationPhoto": "Sale Confirmation Photo",
+    "successMessage": "Feed sale recorded!",
+    "submitButton": "Submit Feed Sale",
+    "directSale": "Direct Sale",
+    "deliveries": "Deliveries",
+    "pendingDeliveries": "Pending Assignments"
+  },
+  "qualityCheckForm": {
+    "title": "3. Quality Check",
+    "capturePhotos": "Capture photos of the quality test results.",
+    "fatLabel": "Fat %",
+    "snfLabel": "SNF %",
+    "acidityLabel": "Acidity",
+    "densityLabel": "Density / CLR",
+    "waterLabel": "Water %",
+    "readingValues": "Analyzing image with AI...",
+    "readValuesError": "AI could not reliably read values. Please enter them manually.",
+    "readValuesSuccess": "AI successfully read values from the image.",
+    "successMessage": "Quality check recorded!",
+    "submitButton": "Submit Quality Check"
+  },
+  "audioRecorder": {
+    "addAudioNote": "Add Audio Note",
+    "startRecording": "Start Recording",
+    "stopRecording": "Stop Recording",
+    "deleteRecording": "Delete recording"
+  },
+  "gemini": {
+    "readWeightPrompt": "Analyze the image of a digital weighing scale. Your task is to identify and extract the primary weight reading. The output must be a JSON object with a single key, 'weight', containing the numerical value of the weight. Focus only on the largest, most prominent number on the scale's display. Ignore any smaller numbers, units (like kg), or labels. If the display is unclear, obstructed, or no numerical weight is visible, the value for 'weight' should be 0.",
+    "readQualityPrompt": "Analyze the image of a milk quality testing machine's display. Extract the values for 'FAT', 'SNF', 'Density' (or CLR), and 'Water' (often labeled 'W'). Return a JSON object with keys 'fat', 'snf', 'density', and 'water' and their corresponding string values. If a value is not present, return an empty string for that key."
+  },
+  "setupGuide": {
+    "title": "Welcome to Shivansh Dairy!",
+    "subtitle": "Let's connect your app to a backend.",
+    "intro": "This app requires a Supabase backend to store and manage data. Follow these simple steps to get set up. It's free and takes about 5 minutes.",
+    "step1": {
+      "title": "Create a Supabase Project",
+      "body": "Go to <a href='https://supabase.com' target='_blank' rel='noopener noreferrer' class='text-blue-600 font-semibold underline'>supabase.com</a>, sign up for a free account, and create a new project."
+    },
+    "step2": {
+      "title": "Set Up the Database Schema",
+      "body": "Once your project is created, find the `SQL_SETUP.md` file in this application's code. Copy its contents and run it in the Supabase SQL Editor to create your data tables."
+    },
+    "step3": {
+      "title": "Find Your API Credentials",
+      "body": "In your Supabase project, go to <b>Settings > API</b>. You will need the <b>Project URL</b> and the <b>anon public</b> key from this page."
+    },
+    "step4": {
+      "title": "Configure the App",
+      "body": "Open the `supabaseConfig.ts` file in the code editor. Replace the placeholder strings with the URL and key you copied in the previous step."
+    },
+    "step5": {
+        "title": "Configure CORS Settings",
+        "body": "For security, Supabase blocks API requests from unknown websites. You must tell Supabase to trust your app's URL.<br/>1. In your Supabase project, go to <b>Project Settings > API</b>.<br/>2. Scroll down to <b>CORS origins</b>.<br/>3. Add your app's URL below to the list. For local development, this is often `http://localhost:PORT`.",
+        "currentUrl": "Your current app URL is:",
+        "important": "This step is crucial to fix 'Failed to fetch' or CORS errors."
+    },
+    "step6": {
+        "title": "Deploy Backend Functions (Critical)",
+        "body": "For AI features and Telegram notifications, you must deploy the provided serverless function.<br/>1. Open your terminal in the project folder.<br/>2. Run: <code>npx supabase functions deploy dynamic-service --no-verify-jwt</code><br/>3. Set your Gemini API key: <code>npx supabase secrets set GEMINI_API_KEY=your_key</code>"
+    },
+    "footer": "Once you have updated the config file, the app will automatically reload.",
+    "dbUpdateRequired": "Database Update Required",
+    "dbUpdateMessage": "Your database schema is out of date. To ensure the app works correctly, please copy and run the SQL script below in your Supabase SQL Editor.",
+    "copySql": "Copy SQL Script",
+    "copied": "Copied!"
+  },
+  "adminPanel": {
+    "title": "Admin Panel",
+    "farmersTab": "Farmers",
+    "productsTab": "Products",
+    "reportsTab": "Reports",
+    "driversTab": "Drivers",
+    "customizationTab": "Customize",
+    "settingsTab": "Settings",
+    "notificationsTab": "Notifications",
+    "securityTab": "Security",
+    "assignmentsTab": "Assignments",
+    "buttons": {
+      "addFarmer": "Add Farmer",
+      "addProduct": "Add Product",
+      "addDriver": "Add Driver",
+      "assignFeed": "Assign Feed",
+      "save": "Save Changes",
+      "cancel": "Cancel",
+      "delete": "Delete",
+      "change": "Change",
+      "upload": "Upload",
+      "testConnection": "Test",
+      "findId": "Find ID",
+      "login": "Login",
+      "bulkUpdate": "Bulk Update",
+      "importMilk": "Import CSV",
+      "generateReport": "Generate Report",
+      "downloadCsv": "Download CSV"
+    },
+    "modal": {
+      "addFarmerTitle": "Add New Farmer",
+      "editFarmerTitle": "Edit Farmer",
+      "addProductTitle": "Add New Product",
+      "editProductTitle": "Edit Product",
+      "addDriverTitle": "Add New Driver",
+      "editDriverTitle": "Edit Driver",
+      "assignFeedTitle": "Assign Feed to Farmer",
+      "deleteTitle": "Confirm Deletion",
+      "deleteConfirm": "Are you sure? This action cannot be undone.",
+      "selectIconTitle": "Select an Icon",
+      "bulkUpdateTitle": "Bulk Update Farmers"
+    },
+    "bulkUpdate": {
+      "instructions": "Upload a CSV file with farmer data. The columns must be in this order: <code>code,name,mobile_number,address,shifts</code>. 'code' and 'name' are mandatory. Use a semicolon (;) to separate multiple shifts (e.g., <code>Morning;Evening</code>).",
+      "downloadTemplate": "Download Template"
+    },
+    "importMilk": {
+        "title": "Import Milk Collection (CSV)",
+        "instructions": "Upload a CSV file with milk collection data. The columns must be: <code>farmer_code,date,shift,weight,fat,snf,density,water</code>. Date format: <code>YYYY-MM-DD</code>.",
+        "success": "{{count}} records imported successfully!",
+        "error": "Failed to import data. Check format."
+    },
+    "form": {
+      "name": "Full Name",
+      "code": "Farmer Code",
+      "address": "Address",
+      "shift": "Shift",
+      "latitude": "Latitude",
+      "longitude": "Longitude",
+      "productName": "Product Name",
+      "imageUrl": "Image URL",
+      "price": "Price (per unit)",
+      "mobileNumber": "Mobile Number",
+      "status": "Status",
+      "selectFarmer": "Select Farmer",
+      "selectProduct": "Select Product",
+      "quantity": "Quantity"
+    },
+    "reports": {
+        "title": "Reports",
+        "dateRange": "Date Range",
+        "startDate": "Start Date",
+        "endDate": "End Date",
+        "filterFarmer": "Filter by Farmer (Optional)",
+        "allFarmers": "All Farmers",
+        "summary": "Summary for Period",
+        "totalMilk": "Total Milk",
+        "totalFeedSales": "Total Feed Sales",
+        "noData": "No data found for the selected criteria.",
+        "detailedLog": "Detailed Log"
+    },
+    "customization": {
+      "title": "App Icon Customization",
+      "description": "Change the default icons used throughout the application. Your choices will be saved on this device.",
+      "home": "Home / Dashboard Icon",
+      "milk": "Milk Collection Icon",
+      "quality": "Quality Check Icon",
+      "feed": "Feed Sale Icon",
+      "admin": "Admin Panel Icon",
+      "sync": "Sync Button Icon",
+      "user": "Default User Icon",
+      "checkCircle": "Submission Success Icon",
+      "list": "List View Icon",
+      "map": "Map View Icon",
+      "chevronRight": "Navigation Arrow Icon",
+      "language": "Language Selector Icon",
+      "settings": "Settings Tab Icon",
+      "customize": "Customize Tab Icon",
+      "notifications": "Notifications Tab Icon",
+      "security": "Security Tab Icon"
+    },
+    "settings": {
+      "title": "App Settings",
+      "showTotalMilk": "Show 'Total Milk' on Dashboard",
+      "showTotalMilkDesc": "If enabled, drivers will see the total milk collected during their shift.",
+      "allowFileUploads": "Allow File Uploads",
+      "allowFileUploadsDesc": "If enabled, drivers can upload photos from their device's storage. Live camera capture will always be available.",
+      "autoDownloadImages": "Auto-download processed images",
+      "autoDownloadImagesDesc": "If enabled, watermarked photos will be saved to the device's gallery automatically.",
+      "appName": "App Name",
+      "appNameDesc": "The name of the application displayed in the header and login screen.",
+      "appLogo": "App Logo",
+      "appLogoUrlDesc": "Upload a logo for the application header and login screen (PNG, JPG, SVG recommended)."
+    },
+    "error": {
+        "requiredFields": "Please fill in all required fields."
+    },
+    "password": {
+      "title": "Admin Access Required",
+      "prompt": "Please enter the admin password to continue.",
+      "error": "Incorrect password. Please try again.",
+      "fetchError": "Could not verify password. Check your network connection.",
+      "submit": "Submit",
+      "forgot": "Forgot Password?",
+      "forgotTitle": "Password Recovery",
+      "forgotInstructions": "To reset the admin password, please log in to your Supabase project, navigate to the <b>Table Editor > app_config</b> table, and manually edit the `admin_password` field for the row with `id = 1`.",
+      "changeTitle": "Change Admin Password",
+      "currentPassword": "Current Password",
+      "newPassword": "New Password",
+      "confirmPassword": "Confirm New Password",
+      "mismatchError": "New passwords do not match.",
+      "lengthError": "Password must be at least 4 characters long.",
+      "updateSuccess": "Password updated successfully.",
+      "updateError": "Failed to update password."
+    }
+  },
+  "telegramSettings": {
+    "title": "Telegram Notifications",
+    "description": "Get instant notifications with photos in a Telegram group for new submissions.",
+    "botTokenLabel": "1. Telegram Bot Token",
+    "chatIdLabel": "2. Telegram Chat ID",
+    "instructionsTitle": "How to set up notifications",
+    "instructionsStep1": "Talk to <b class='font-semibold'>@BotFather</b> on Telegram, create a new bot, and copy the Bot Token above.",
+    "instructionsStep2": "Create a new group, and add your bot to it as an <b class='font-semibold'>administrator</b>.",
+    "instructionsStep3": "Click the 'Find ID' button. Then, go to your group and send any message (like '/start'). The app will automatically find the correct Chat ID."
+  },
+  "toasts": {
+    "syncSuccess": "{{count}} pending submissions synced successfully!",
+    "syncFailed": "Sync failed. Please check your connection and try again.",
+    "farmerSaved": "Farmer saved successfully.",
+    "farmerDeleted": "Farmer deleted.",
+    "productSaved": "Product saved successfully.",
+    "productDeleted": "Product deleted.",
+    "ratesSaved": "Milk rates updated successfully.",
+    "driverSaved": "Driver saved successfully.",
+    "driverDeleted": "Driver deleted.",
+    "settingsSaved": "Settings saved successfully.",
+    "iconUploaded": "Custom icon uploaded successfully.",
+    "iconUploadFailed": "Icon upload failed. Please use a valid PNG file.",
+    "locationError": "Could not get location. Watermark may be incomplete.",
+    "imageProcessError": "Failed to process and watermark image.",
+    "imageSaved": "Image saved to your downloads folder.",
+    "imageSaveError": "Could not save image to device.",
+    "telegramSending": "Sending Telegram notification...",
+    "telegramSuccess": "Notification sent to Telegram group!",
+    "telegramError": "Failed to send Telegram notification.",
+    "telegramSettingsSaved": "Telegram settings saved.",
+    "telegramTestSuccess": "Test message sent successfully!",
+    "telegramTestError": "Test failed. Please check your settings and try again.",
+    "telegramEnterTokenFirst": "Please enter your Bot Token before finding the Chat ID.",
+    "telegramFindingChatId": "Go to your Telegram group and send a message. Listening for the next 10 seconds...",
+    "telegramChatIdFound": "Success! Chat ID found and filled in.",
+    "telegramChatIdNotFound": "Could not find Chat ID. Make sure the bot is an admin in the group and that you sent a message.",
+    "telegramChatIdError": "Failed to find Chat ID",
+    "milkCollectionQueued": "Milk collection saved. AI will process the weight in the background.",
+    "qualityCheckQueued": "Quality check saved. AI will process the values in the background.",
+    "sqlCopied": "SQL script copied to clipboard!",
+    "bulkUpdateSuccess": "{{count}} farmer records updated successfully!",
+    "bulkUpdateError": "Bulk update failed. Please check your data and try again.",
+    "csvParsingError": "Error parsing CSV on line {{line}}. Please ensure the format is correct.",
+    "assignmentCreated": "Feed assigned! OTP: {{otp}}",
+    "deliveryVerified": "Verified! Feed marked as delivered.",
+    "invalidOtp": "Invalid OTP. Please try again."
+  },
+  "dailyLog": {
+    "title": "Today's Log",
+    "totalMilk": "Total Milk Today",
+    "totalFeedSales": "Total Feed Sales",
+    "noSubmissions": "You haven't made any submissions yet today.",
+    "fetchingError": "Could not load today's log."
+  },
+  "ledger": {
+    "milkCredit": "Milk Credit",
+    "feedDebit": "Feed Purchases",
+    "netBalance": "Net Balance"
+  },
+  "manualEntry": {
+    "title": "Find Farmer by Code",
+    "prompt": "Enter the farmer's code to look them up.",
+    "placeholder": "e.g., S001",
+    "button": "Find Farmer",
+    "notFound": "Farmer with code '{{code}}' not found.",
+    "finding": "Finding farmer...",
+    "fetchError": "Could not load farmer list. Please check your connection."
+  },
+  "tooltips": {
+    "changeLanguage": "Change Language",
+    "adminPanel": "Admin Panel",
+    "logout": "Logout",
+    "sync": "Sync Pending Submissions",
+    "listView": "List View",
+    "mapView": "Map View",
+    "addPhoto": "Add a photo",
+    "saveToDevice": "Save a low-res copy to your device",
+    "findByCode": "Find a farmer by their code",
+    "notifications": "View Notifications"
+  },
+  "alerts": {
+    "title": "Notifications",
+    "noAlerts": "No new notifications.",
+    "markAllRead": "Mark all as read"
+  },
+  "feedAssignment": {
+      "title": "Feed Deliveries",
+      "noAssignments": "No pending deliveries.",
+      "deliver": "Deliver",
+      "otpPrompt": "Ask the farmer for the 4-digit OTP.",
+      "verified": "Delivery Verified",
+      "otp": "OTP"
+  }
+}

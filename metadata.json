@@ -1,0 +1,12 @@
+{
+  "name": "Shivansh Dairy",
+  "description": "An application for dairy collection drivers to record milk weigh-ins and animal feed sales for farmers, featuring AI-powered weight detection from images.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone",
+    "geolocation",
+    "bluetooth",
+    "usb",
+    "serial"
+  ]
+}
